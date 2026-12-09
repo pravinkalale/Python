@@ -341,7 +341,12 @@
 # s.show()       
 
 
-for i in range(1,6):
-    if i == 3:
-        break
-    print(i, end=" ")
+# for i in range(1,6):
+#     if i == 3:
+#         break
+#     print(i, end=" ")
+
+
+def add(*args):
+    return sum(args)
+print(add(10,20,30))
