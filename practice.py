@@ -347,6 +347,12 @@
 #     print(i, end=" ")
 
 
-def add(*args):
-    return sum(args)
-print(add(10,20,30))
+# def add(*args):
+#     return sum(args)
+# print(add(10,20,30))
+
+a = [10,20,30]
+b = [10,20,30]
+
+print(a==b)
+print(a is b)
