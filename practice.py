@@ -351,8 +351,11 @@
 #     return sum(args)
 # print(add(10,20,30))
 
-a = [10,20,30]
-b = [10,20,30]
+# a = [10,20,30]
+# b = [10,20,30]
 
-print(a==b)
-print(a is b)
+# print(a==b)
+# print(a is b)
+
+student = {"name": "Pravin", "age": 23}
+print(student.get("city","Pune"))
