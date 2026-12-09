@@ -12,3 +12,4 @@ if temp == reverse:
     print("Palindrome Number")
 else:
     print("Not Palindrome Number")
+    

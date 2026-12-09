@@ -11,3 +11,4 @@ if(temp==sum):
     print("given number is Armstrong number")
 else:
     print("given number is not Armstrong number")
+    
