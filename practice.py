@@ -359,3 +359,4 @@
 
 student = {"name": "Pravin", "age": 23}
 print(student.get("city","Pune"))
+print(student.get("city","Nadnded"))
