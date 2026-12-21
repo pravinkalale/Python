@@ -27,4 +27,4 @@ width = float(input("Enter a width: "))
 
 area = length * width
 
-print("Area of rectahle:",area of rectangle)
+print("Area of rectahle:",area)
