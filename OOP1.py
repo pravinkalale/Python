@@ -20,13 +20,25 @@
 # b.show_balance()
 
 
-class Student:
-    def __init__(self):
-        self.__marks = 80
+# class Student:
+#     def __init__(self):
+#         self.__marks = 80
         
-s = Student()
+# s = Student()
 
-s.__marks = 95
+# s.__marks = 95
 
-print(s._Student__marks)
-print(s.__marks)
+# print(s._Student__marks)
+# print(s.__marks)
+
+
+class Parent:
+    def __init__(self,name):
+        self.name = name 
+        
+class Child(Parent):
+    def show(self):
+        print(self.name)
+        
+ch = Child("pravin")
+ch.show()
