@@ -12,3 +12,20 @@ if(temp==sum):
 else:
     print("given number is not Armstrong number")
     
+    
+num = int(input("Enter a number: "))
+
+sum = 0 
+temp = num
+
+while num > 0:
+    rem = num % 10 
+    sum = sum + num**3
+    num = num//10
+    
+if temp == sum:
+    print("given number is armstrong")
+else: 
+    print("given number is not armstrong")
+    
+    
